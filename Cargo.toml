@@ -9,7 +9,7 @@ name = "pact-avro-plugin"
 path = "src/main.rs"
 
 [dependencies]
-apache-avro = "0.22"
+apache-avro = "0.23"
 bytes = "1"
 clap = { version = "4", features = ["derive"] }
 hex = "0.4"
