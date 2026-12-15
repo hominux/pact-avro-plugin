@@ -29,5 +29,7 @@ Rust Pact plugin that adds Avro content matching and generation over the Pact pl
 
 # Git
 - Conventional Commit titles ending in `(#issue)` or `NO_ISSUE`; Rust changes use `feat(rust):` / `fix(rust):`, breaking changes append `!`.
+- Name branches `<type>/<issue>_<snake_case_description>` (`<issue>` is the bare number, e.g. `198`), or `<type>/NO_ISSUE_<snake_case_description>` when no issue exists.
+- Keep pre-existing issues unrelated to the assigned issue out of the change; file an issue for them instead.
 - Workflows pin actions to full commit SHAs with a version comment, run Cargo with `--locked` and grant `contents: read` unless a job needs more. `zizmor` checks them.
 - Releases go through the "Prepare release" workflow; never move or delete a published tag.
