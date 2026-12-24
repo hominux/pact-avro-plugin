@@ -8,6 +8,6 @@
     }
   },
   "enabledPlugins": {
-    "rust@ustekai-skills": true
+    "rust-standards@ustekai-skills": true
   }
 }
